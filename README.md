@@ -1,5 +1,18 @@
 # Atlas
 
+<p align="center">
+  <a href="https://github.com/dandyArise/Atlas/stargazers"><img src="https://img.shields.io/github/stars/dandyArise/Atlas?style=flat-square" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/github/languages/top/dandyArise/Atlas?style=flat-square" alt="Primary language">
+  <img src="https://img.shields.io/github/last-commit/dandyArise/Atlas?style=flat-square" alt="Last commit">
+  <a href="https://github.com/dandyArise/Atlas/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dandyArise/Atlas?style=flat-square" alt="License"></a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#download-and-run">Download and run</a> ·
+  <a href="#limits">Limits</a>
+</p>
+
 [Français](README.fr.md) · [Download for Windows](https://github.com/dandyArise/Atlas/releases/latest) · [Builds](https://github.com/dandyArise/Atlas/actions)
 
 **See where your Windows applications connect.** Atlas is a Rust network monitor with a world map, application icons, local connection history and reputation alerts. Inspired by the visibility offered by Little Snitch, it is an independent project, with no affiliation.
